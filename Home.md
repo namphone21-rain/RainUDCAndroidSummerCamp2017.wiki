@@ -40,3 +40,4 @@ Welcome to the RainUDCAndroidSummerCamp2017 wiki!
 ## Day 8. 
 * If the presentation is not done, continue
 Celebrate
+
